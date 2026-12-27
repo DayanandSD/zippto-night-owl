@@ -2,7 +2,7 @@
 - Report (CFO memo on page 1): outputs/Zippto_Night_Owl_report.pdf
 - Answer table: outputs/answer_table.md
 - SQL: sql/01_clean.sql, sql/02_questions.sql
-- Live dashboard: ADD YOUR STREAMLIT LINK
+- Live dashboard: https://zippto-night-owl-dayanand.streamlit.app
 
 ## Run
 Put the dataset CSV/JSON files in data/, then:
